@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kelime Bulmacası gizlilik politikası / privacy policy">
+  <title>Kelime Bulmacası — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;line-height:1.65;max-width:980px;margin:40px auto;padding:0 20px;color:#1f2937;background:#ffffff}
+    h1,h2{color:#111827}
+    h1{font-size:28px;margin-bottom:8px}
+    h2{font-size:20px;margin-top:28px}
+    .muted{color:#6b7280}
+    .box{background:#f3f4f6;border-radius:12px;padding:18px;margin:20px 0}
+    hr{border:0;border-top:1px solid #e5e7eb;margin:48px 0}
+    a{color:#2563eb}
+    ul{padding-left:22px}
+    code{font-size:0.95em}
+  </style>
+</head>
+<body>
+
+<h1>Gizlilik Politikası</h1>
+<p class="muted">
+  <strong>Uygulama:</strong> Kelime Bulmacası<br>
+  <strong>Paket adı:</strong> <code>com.kelimebulmacasi.oyunu</code><br>
+  <strong>Son güncelleme:</strong> 27 Kasım 2026
+</p>
+
+<div class="box">
+Bu metin, Kelime Bulmacası Android kaynak kodu ve Contabo üzerindeki canlı oyun sunucusu yapılandırmasına göre hazırlanmıştır.
+Kaynak kodda doğrulanmayan kişisel geliştirici iletişim bilgileri uydurulmamıştır.
+</div>
+
+<h2>1. Genel yaklaşım</h2>
+<p>Uygulama; bulmaca oynatma, reklam gösterme, Google Play satın alma doğrulama ve isteğe bağlı çevrim içi Dünya Kapışması / arkadaş özelliklerini sunar.
+E-posta veya şifre ile hesap oluşturma yoktur. Çevrim içi özellikler için cihazda üretilen anonim bir kimlik bilgisi kullanılır.</p>
+
+<h2>2. Cihazda saklanan veriler</h2>
+<ul>
+  <li>Bölüm ilerlemesi, sarı altın, yeşil elmas, araçlar, dil ve ayarlar</li>
+  <li>Satın alma fiş özetleri (cihaz kaydı)</li>
+  <li>Çevrim içi özellikler için rastgele 64 karakterlik anonim kimlik bilgisi</li>
+  <li>İsteğe bağlı takma ad ve JPEG profil fotoğrafı (oyuncu seçerse)</li>
+</ul>
+<p>Bu veriler uygulama silinene veya uygulama verisi temizlenene kadar cihazda kalabilir.</p>
+
+<h2>3. Sunucuya gönderilen / sunucuda tutulan veriler</h2>
+<p>Çevrim içi özellikler açıkken HTTPS ile <code>kelime.canligorusmeceviri.site</code> adresindeki Contabo sunucusuna bağlanılır. Sunucu tarafında şunlar işlenebilir:</p>
+<ul>
+  <li>Anonim kimliğin SHA-256 özeti (hesap kimliği)</li>
+  <li>Yeşil elmas cüzdan bakiyesi ve maç sonuçları</li>
+  <li>Arkadaş ilişkileri ve isteğe bağlı profil (takma ad / avatar)</li>
+  <li>AdMob yeşil ödül SSV doğrulama kayıtları</li>
+  <li>Google Play satın alma doğrulama özetleri (ürün kimliği ve işlem özeti; doğrulanmayan satın almaya kredi verilmez)</li>
+  <li>WebRTC eşleşme için sinyalleşme verileri</li>
+</ul>
+<p>İnternet güvenli modda sunucu medya rölesi kapalıdır; maç görüntü/sesi eşler arası WebRTC ile taşınır.</p>
+
+<h2>4. Kamera ve mikrofon</h2>
+<p>Dünya Kapışması / arkadaş maçlarında görüntülü-sesli bağlantı için kamera ve mikrofon izni istenebilir.
+Bu izinler ilgili özelliği kullanırken işe yarar. Kaynak koda göre internet güvenli modda ses/görüntü sunucu üzerinden röle edilmez.</p>
+
+<h2>5. Reklamlar</h2>
+<p>Uygulama AdMob (açılış, geçiş, ödüllü) ve yedek olarak Unity Ads kullanabilir. Google UMP ile gizlilik/onay formu gösterilebilir.
+Bu SDK’lar reklam sunumu, ölçüm ve sahteciliğin önlenmesi için teknik veriler işleyebilir (ör. reklam kimliği, IP/yaklaşık konum, cihaz/uygulama bilgileri). Ayrıntılar Google ve Unity politikalarındadır:</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Gizlilik Politikası</a></li>
+  <li><a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google reklam teknolojileri</a></li>
+  <li><a href="https://unity.com/legal/privacy-policy" rel="noopener noreferrer">Unity Gizlilik Politikası</a></li>
+</ul>
+
+<h2>6. Google Play Billing</h2>
+<p>Uygulama içi satın almalar Google Play Billing ile yapılır. Satın alma jetonları Google Play Developer API ile doğrulanır ve anonim hesap özeti ile ilişkilendirilir.
+Doğrulanmayan işlem için altın veya elmas eklenmez.</p>
+
+<h2>7. Teknik günlükler</h2>
+<p>HTTPS barındırma ve işletim sırasında IP adresi, zaman ve istek meta verisi gibi standart sunucu günlükleri oluşabilir.</p>
+
+<h2>8. Çocuklar</h2>
+<p>Uygulama genel kitleye yönelik bir bulmaca oyunudur. Reklam içerik ayarı genel kitle (G) yönündedir.
+13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplanmaz.</p>
+
+<h2>9. Saklama ve silme</h2>
+<p>Cihaz verileri uygulama/veri silme ile kalkabilir. Sunucu cüzdanı ve ilişkili kayıtlar hizmet sürdüğü sürece Contabo veritabanında tutulur.
+Bu kaynak sürümünde sunucu hesabını uygulama içinden silen ayrı bir akış doğrulanmamıştır.</p>
+
+<h2>10. İletişim</h2>
+<p>Bu Gizlilik Politikası veya uygulamanın gizlilik uygulamaları hakkında sorularınız için:</p>
+<p>E-posta: <a href="mailto:dertsiz_99@hotmail.com">dertsiz_99@hotmail.com</a></p>
+
+<hr>
+
+<h1>Privacy Policy</h1>
+<p class="muted">
+  <strong>App:</strong> Kelime Bulmacası<br>
+  <strong>Package:</strong> <code>com.kelimebulmacasi.oyunu</code><br>
+  <strong>Last updated:</strong> 27 November 2026
+</p>
+
+<div class="box">
+This notice is based on the Kelime Bulmacası Android source code and the live Contabo game-server configuration.
+Personal developer contact details that are not verified in that source are not invented here.
+</div>
+
+<h2>1. Overview</h2>
+<p>The app provides puzzle gameplay, ads, Google Play purchase verification, and optional online World Race / friends features.
+There is no email/password account. Online features use an anonymous credential created on the device.</p>
+
+<h2>2. Data stored on the device</h2>
+<ul>
+  <li>Level progress, gold, green gems, boosters, language and settings</li>
+  <li>Purchase receipt summaries</li>
+  <li>A random 64-character anonymous credential for online features</li>
+  <li>Optional display name and JPEG avatar (if the player sets them)</li>
+</ul>
+
+<h2>3. Data sent to / stored on the server</h2>
+<p>When online features are used, the app connects over HTTPS to <code>kelime.canligorusmeceviri.site</code>. The server may process:</p>
+<ul>
+  <li>SHA-256 digest of the anonymous credential (account id)</li>
+  <li>Green-gem wallet balance and match outcomes</li>
+  <li>Friend links and optional profile data</li>
+  <li>AdMob green-reward SSV verification records</li>
+  <li>Google Play purchase verification summaries (unverified purchases are not credited)</li>
+  <li>WebRTC signaling for match setup</li>
+</ul>
+<p>In internet-safe mode the server media relay is disabled; match audio/video is peer-to-peer WebRTC.</p>
+
+<h2>4. Camera and microphone</h2>
+<p>Camera and microphone may be requested for World Race / friend video matches.
+In internet-safe mode, media is not relayed through the game server.</p>
+
+<h2>5. Advertising</h2>
+<p>The app may use AdMob and Unity Ads, and Google UMP for consent. Those SDKs may process technical data for serving, measurement and fraud prevention. See Google and Unity privacy policies linked above.</p>
+
+<h2>6. Google Play Billing</h2>
+<p>In-app purchases use Google Play Billing. Purchase tokens are verified with the Google Play Developer API and linked to the anonymous account digest. No gold/gems are granted without verification.</p>
+
+<h2>7. Technical logs</h2>
+<p>Standard hosting logs such as IP address, time and request metadata may be created for HTTPS traffic.</p>
+
+<h2>8. Children</h2>
+<p>This is a general-audience puzzle game. Ad content rating is configured toward general audiences (G). We do not knowingly collect personal information from children under 13.</p>
+
+<h2>9. Retention</h2>
+<p>Device data can be removed by uninstalling the app or clearing app data. Server wallet records remain while the service is operated. An in-app server-account deletion flow is not verified in this source version.</p>
+
+<h2>10. Contact</h2>
+<p>For questions about this Privacy Policy or the app’s privacy practices:</p>
+<p>Email: <a href="mailto:dertsiz_99@hotmail.com">dertsiz_99@hotmail.com</a></p>
+
+</body>
+</html>
